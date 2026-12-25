@@ -1,8 +1,24 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="小店老闆的 AI 技能包：8 個技能，裝進 Claude 就能用" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-2f3f7a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Eight tested Claude skills for small-business owners in Taiwan: payroll, contracts, meetings and more.</sub></p>
+<!-- 門面結束 -->
+
 # tw-business-skills
 
 台灣小型事業與不動產門市用的 **Claude Code 技能包**：8 個技能，涵蓋勞動法規檢核、法律紅旗、報告網頁、客戶網站、會議整理、現金流試算、不動產單據、事業證偽。
 
 > **重要聲明**：本套件是 AI 助理用的「檢核流程與計算工具」，**不是法律、稅務、勞動或會計專業意見**。條文與數字會修正，法規基準日為 2026-10-24。涉及簽約、募資、僱用、報稅時，請洽律師、會計師或主管機關。
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## ⚠️ 免責聲明（法律、勞動相關技能）
 
